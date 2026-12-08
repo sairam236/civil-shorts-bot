@@ -5,6 +5,9 @@ on:
     # 17:00 UTC = 10:30 PM IST. Renders take ~40 min; videos are uploaded
     # as scheduled and go public at 02:30 AM IST (21:00 UTC).
     - cron: '0 17 * * *'
+  push:
+    branches: [main]
+    paths: ['engine/**', 'requirements.txt', '.github/workflows/**', 'run_day.py']
   workflow_dispatch:
     inputs:
       upload:
@@ -80,7 +83,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
-          if [ "${{ github.event.inputs.upload }}" = "false" ]; then
+          if [ "${{ github.event_name }}" = "push" ] || [ "${{ github.event.inputs.upload }}" = "false" ]; then
             python run_day.py --no-upload
           else
             python run_day.py && python upload.py

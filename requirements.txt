@@ -9,3 +9,5 @@ pillow==12.3.0
 num2words==0.5.14
 google-api-python-client
 google-auth
+torchcodec==0.17.0
+soundfile==0.14.0
