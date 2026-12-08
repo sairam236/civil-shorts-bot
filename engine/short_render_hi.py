@@ -286,7 +286,7 @@ if __name__ == '__main__':
             todo = [(k, v) for k, v in L if prev.get(k) != v or not os.path.exists(f'{dd}/{k}_raw.wav')]
             json.dump(L, open(f'{dd}/lines.json', 'w'), ensure_ascii=False); json.dump(todo, open(f'{dd}/todo.json', 'w'), ensure_ascii=False)
             if todo: jobs.append(f'{dd}/todo.json:{dd}')
-        if jobs: subprocess.run(['python3', '/home/claude/voices_gen_hi.py'] + jobs, check=True, stderr=subprocess.DEVNULL)
+        if jobs: subprocess.run(['python3', '/home/claude/voices_gen_hi.py'] + jobs, check=True)
         repost(ns)
     elif cmd == 'render':
         ns = [int(x) for x in sys.argv[2:]]; jobs = []
