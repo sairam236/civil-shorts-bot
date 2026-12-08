@@ -29,8 +29,10 @@ def pending_day(day=None):
     return days[0] if days else None
 
 
-def render(day):
+def render(day, one=False):
     files = sorted(glob.glob(f'{ROOT}/queue/{day}/*.py'))
+    if one:
+        files = files[:1]
     jobs = {}
     items = []
     for i, f in enumerate(files, 1):
@@ -44,6 +46,7 @@ def render(day):
         open(f'{ENG}/{sd}/q{n}.py', 'w').write('SPEC = ' + repr(S) + '\n')
         jobs.setdefault(lang, []).append(n)
         items.append((S, f'{ENG}/{od}/{n}/{S["outname"]}'))
+        S['_src'] = f
     for lang, ns in jobs.items():
         r = LANG[lang][0]
         nums = [str(n) for n in ns]
@@ -69,18 +72,25 @@ def main():
         print('queue empty – nothing to do')
         return
     print('day', day, flush=True)
-    vids = render(day)
+    one = '--one' in args
+    vids = render(day, one)
     if '--no-upload' in args:
         print('rendered', len(vids), 'videos (upload skipped)')
         return
     import upload
-    publish = upload.publish_time()
+    publish = None if one else upload.publish_time()
     done = []
     for S, path in vids:
+        src = S.pop('_src')
         vid = upload.upload(path, S, publish)
         done.append(dict(id=vid, lang=S['lang'], file=S['file'], title=S['title'],
                          publish=publish, uploaded=dt.datetime.utcnow().isoformat() + 'Z'))
         print('uploaded', vid, S['title'], flush=True)
+    if one:
+        os.makedirs(f'{ROOT}/done/test', exist_ok=True)
+        shutil.move(src, f'{ROOT}/done/test/{day}_' + os.path.basename(src))
+        json.dump(done, open(f'{ROOT}/done/test/{day}_uploaded.json', 'w'), ensure_ascii=False, indent=1)
+        return
     os.makedirs(f'{ROOT}/done', exist_ok=True)
     shutil.move(f'{ROOT}/queue/{day}', f'{ROOT}/done/{day}')
     json.dump(done, open(f'{ROOT}/done/{day}/uploaded.json', 'w'), ensure_ascii=False, indent=1)
