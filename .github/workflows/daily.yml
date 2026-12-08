@@ -1,0 +1,104 @@
+name: Daily civil Shorts
+
+on:
+  schedule:
+    # 17:00 UTC = 10:30 PM IST. Renders take ~40 min; videos are uploaded
+    # as scheduled and go public at 02:30 AM IST (21:00 UTC).
+    - cron: '0 17 * * *'
+  workflow_dispatch:
+    inputs:
+      upload:
+        description: 'Upload to YouTube (false = render only, for testing)'
+        default: 'true'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-shorts
+  cancel-in-progress: false
+
+jobs:
+  shorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: System packages
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+
+      - name: Python packages
+        run: |
+          pip install --extra-index-url https://download.pytorch.org/whl/cpu torch torchaudio
+          pip install coqui-tts num2words pillow numpy google-api-python-client google-auth
+
+      - name: Engine to /home/claude
+        run: |
+          sudo mkdir -p /home/claude && sudo chown $USER /home/claude
+          cp -r engine/. /home/claude/
+          mkdir -p /home/claude/tts
+
+      - name: Which voice models are needed today
+        id: langs
+        run: |
+          D=$(ls queue | sort | head -1)
+          echo "day=$D" >> $GITHUB_OUTPUT
+          L=$(grep -ho "'lang': '[a-z]*'" queue/$D/*.py 2>/dev/null | sort -u | grep -o "[a-z][a-z]'$" | tr -d "'" | tr '\n' ' ')
+          echo "langs=$L" >> $GITHUB_OUTPUT
+          echo "key=$(echo $L | tr ' ' '-')" >> $GITHUB_OUTPUT
+          echo "day $D langs $L"
+
+      - name: Cache voice models
+        uses: actions/cache@v4
+        with:
+          path: /home/claude/tts
+          key: indic-tts-${{ steps.langs.outputs.key }}
+          restore-keys: indic-tts-
+
+      - name: Download voice models (AI4Bharat Indic-TTS)
+        run: |
+          cd /home/claude/tts
+          for L in ${{ steps.langs.outputs.langs }}; do
+            case $L in te) D=model;; en) D=model_en;; hi) D=model_hi;; esac
+            if [ ! -f $D/$L/hifigan/best_model.pth ]; then
+              curl -sSL -o $L.zip https://github.com/AI4Bharat/Indic-TTS/releases/download/v1-checkpoints-release/$L.zip
+              mkdir -p $D && unzip -q $L.zip -d $D && rm $L.zip
+            fi
+          done
+          du -sh /home/claude/tts/*
+
+      - name: Render and upload
+        if: steps.langs.outputs.day != ''
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          if [ "${{ github.event.inputs.upload }}" = "false" ]; then
+            python run_day.py --no-upload
+          else
+            python run_day.py && python upload.py
+          fi
+
+      - name: Keep rendered videos for 7 days
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: shorts-${{ steps.langs.outputs.day }}
+          path: out/
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Save progress (queue -> done, stats)
+        if: always()
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          git add -A queue done stats.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Uploaded ${{ steps.langs.outputs.day }}" && git push)
