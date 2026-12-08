@@ -79,22 +79,23 @@ def main():
         return
     import upload
     publish = None if one else upload.publish_time()
-    done = []
+    os.makedirs(f'{ROOT}/done/{day}', exist_ok=True)
+    log = f'{ROOT}/done/{day}/uploaded.json'
+    done = json.load(open(log)) if os.path.exists(log) else []
     for S, path in vids:
         src = S.pop('_src')
-        vid = upload.upload(path, S, publish)
+        try:
+            vid = upload.upload(path, S, publish)
+        except Exception as e:  # quota or network: keep the rest for the next run
+            print('upload stopped:', e, flush=True)
+            break
         done.append(dict(id=vid, lang=S['lang'], file=S['file'], title=S['title'],
                          publish=publish, uploaded=dt.datetime.utcnow().isoformat() + 'Z'))
+        shutil.move(src, f'{ROOT}/done/{day}/' + os.path.basename(src))
+        json.dump(done, open(log, 'w'), ensure_ascii=False, indent=1)
         print('uploaded', vid, S['title'], flush=True)
-    if one:
-        os.makedirs(f'{ROOT}/done/test', exist_ok=True)
-        shutil.move(src, f'{ROOT}/done/test/{day}_' + os.path.basename(src))
-        json.dump(done, open(f'{ROOT}/done/test/{day}_uploaded.json', 'w'), ensure_ascii=False, indent=1)
-        return
-    os.makedirs(f'{ROOT}/done', exist_ok=True)
-    shutil.move(f'{ROOT}/queue/{day}', f'{ROOT}/done/{day}')
-    json.dump(done, open(f'{ROOT}/done/{day}/uploaded.json', 'w'), ensure_ascii=False, indent=1)
-
+    if os.path.isdir(f'{ROOT}/queue/{day}') and not os.listdir(f'{ROOT}/queue/{day}'):
+        os.rmdir(f'{ROOT}/queue/{day}')
 
 if __name__ == '__main__':
     main()

@@ -89,7 +89,11 @@ jobs:
           if [ "${{ github.event_name }}" = "push" ] || [ "${{ github.event.inputs.upload }}" = "false" ]; then
             python run_day.py --no-upload
           else
-            python run_day.py && python upload.py
+            set +e
+            python run_day.py; R=$?
+            python backlog.py 10
+            python upload.py
+            exit $R
           fi
 
       - name: Keep rendered videos for 7 days
