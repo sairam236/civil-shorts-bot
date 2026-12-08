@@ -41,6 +41,9 @@ jobs:
           pip install --extra-index-url https://download.pytorch.org/whl/cpu torch==2.15.0 torchaudio==2.11.1
           pip install --extra-index-url https://download.pytorch.org/whl/cpu -r requirements.txt
 
+      - name: Check voice library loads
+        run: python -c "from TTS.utils.synthesizer import Synthesizer; print('TTS ok')"
+
       - name: Engine to /home/claude
         run: |
           sudo mkdir -p /home/claude && sudo chown $USER /home/claude
