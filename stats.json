@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-09T02:25:10.104450Z",
+ "updated": "2026-12-10T06:44:16.212086Z",
  "by_language": {
   "en": {
-   "videos": 3,
-   "avg_views": 0.0
+   "videos": 6,
+   "avg_views": 0.5
   },
   "te": {
-   "videos": 3,
-   "avg_views": 0.0
+   "videos": 6,
+   "avg_views": 0.2
   },
   "hi": {
-   "videos": 2,
-   "avg_views": 0.0
+   "videos": 6,
+   "avg_views": 0.3
   }
  },
  "videos": [
@@ -24,7 +24,7 @@
    "uploaded": "2026-12-09T02:24:35.198558Z",
    "views": 0,
    "likes": 0,
-   "privacy": "private"
+   "privacy": "public"
   },
   {
    "id": "0d04eMIMBiE",
@@ -35,7 +35,7 @@
    "uploaded": "2026-12-09T02:24:36.966121Z",
    "views": 0,
    "likes": 0,
-   "privacy": "private"
+   "privacy": "public"
   },
   {
    "id": "9YL-LDJnDDE",
@@ -46,7 +46,7 @@
    "uploaded": "2026-12-09T02:24:39.126957Z",
    "views": 0,
    "likes": 0,
-   "privacy": "private"
+   "privacy": "public"
   },
   {
    "id": "HVDRzNXPZUU",
@@ -55,9 +55,9 @@
    "title": "Plaster Material Quantity | Civil Engineering Explained #Shorts",
    "publish": "2026-12-09T21:00:00Z",
    "uploaded": "2026-12-09T02:24:40.940976Z",
-   "views": 0,
+   "views": 2,
    "likes": 0,
-   "privacy": "private"
+   "privacy": "public"
   },
   {
    "id": "mnjmWHlL7Qc",
@@ -66,9 +66,9 @@
    "title": "క్యూరింగ్ ఎన్ని రోజులు? | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
    "publish": "2026-12-09T21:00:00Z",
    "uploaded": "2026-12-09T02:24:42.610451Z",
-   "views": 0,
+   "views": 1,
    "likes": 0,
-   "privacy": "private"
+   "privacy": "public"
   },
   {
    "id": "-TPOrbIP3aM",
@@ -77,9 +77,9 @@
    "title": "नॉमिनल कवर | Civil Engineering in Hindi #Shorts",
    "publish": "2026-12-09T21:00:00Z",
    "uploaded": "2026-12-09T02:24:44.288477Z",
-   "views": 0,
+   "views": 2,
    "likes": 0,
-   "privacy": "private"
+   "privacy": "public"
   },
   {
    "id": "fzW5XeBPkrQ",
@@ -88,9 +88,9 @@
    "title": "RA Bill Basics | Civil Engineering Explained #Shorts",
    "publish": "2026-12-09T21:00:00Z",
    "uploaded": "2026-12-09T02:24:46.083378Z",
-   "views": 0,
+   "views": 1,
    "likes": 0,
-   "privacy": "private"
+   "privacy": "public"
   },
   {
    "id": "L9d12sRlVKI",
@@ -99,6 +99,116 @@
    "title": "తవ్వకం పరిమాణం | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
    "publish": "2026-12-09T21:00:00Z",
    "uploaded": "2026-12-09T02:24:47.510146Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "public"
+  },
+  {
+   "id": "sebn7ciMvRE",
+   "lang": "hi",
+   "file": "Water_Cement_Ratio",
+   "title": "वॉटर सीमेंट रेशियो | Civil Engineering in Hindi #Shorts",
+   "publish": "2026-12-10T21:00:00Z",
+   "uploaded": "2026-12-10T06:43:17.852361Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "private"
+  },
+  {
+   "id": "rpDHQYujcHY",
+   "lang": "en",
+   "file": "Bulking_of_Sand",
+   "title": "Bulking of Sand | Civil Engineering Explained #Shorts",
+   "publish": "2026-12-10T21:00:00Z",
+   "uploaded": "2026-12-10T06:43:20.434535Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "private"
+  },
+  {
+   "id": "KrbE0gWNXv8",
+   "lang": "te",
+   "file": "Tile_Quantity",
+   "title": "టైల్స్ ఎన్ని కావాలి? | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
+   "publish": "2026-12-10T21:00:00Z",
+   "uploaded": "2026-12-10T06:43:23.300024Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "private"
+  },
+  {
+   "id": "Fx8yC0LrWsg",
+   "lang": "hi",
+   "file": "Paint_Quantity",
+   "title": "पेंट की मात्रा | Civil Engineering in Hindi #Shorts",
+   "publish": "2026-12-10T21:00:00Z",
+   "uploaded": "2026-12-10T06:43:26.244503Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "private"
+  },
+  {
+   "id": "TDdbQmDZf1E",
+   "lang": "en",
+   "file": "Fe500_vs_Fe500D",
+   "title": "Fe500 vs Fe500D | Civil Engineering Explained #Shorts",
+   "publish": "2026-12-10T21:00:00Z",
+   "uploaded": "2026-12-10T06:43:28.938319Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "private"
+  },
+  {
+   "id": "t_5WoSsf9xU",
+   "lang": "te",
+   "file": "Rate_Analysis",
+   "title": "రేట్ అనాలిసిస్ బేసిక్స్ | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
+   "publish": "2026-12-10T21:00:00Z",
+   "uploaded": "2026-12-10T06:43:31.087123Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "private"
+  },
+  {
+   "id": "103WeLOgMIY",
+   "lang": "hi",
+   "file": "Measurement_Book",
+   "title": "मेज़रमेंट बुक | Civil Engineering in Hindi #Shorts",
+   "publish": "2026-12-10T21:00:00Z",
+   "uploaded": "2026-12-10T06:43:33.834626Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "private"
+  },
+  {
+   "id": "O5cZJYSK9mI",
+   "lang": "en",
+   "file": "PCC_Below_Footing",
+   "title": "PCC Below Footings | Civil Engineering Explained #Shorts",
+   "publish": "2026-12-10T21:00:00Z",
+   "uploaded": "2026-12-10T06:43:36.788866Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "private"
+  },
+  {
+   "id": "yhv46jbzq7o",
+   "lang": "te",
+   "file": "Construction_Joints",
+   "title": "కన్‌స్ట్రక్షన్ జాయింట్ | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
+   "publish": "2026-12-10T21:00:00Z",
+   "uploaded": "2026-12-10T06:43:40.112913Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "private"
+  },
+  {
+   "id": "9cYI47eJZiQ",
+   "lang": "hi",
+   "file": "Nominal_Mix",
+   "title": "नॉमिनल मिक्स अनुपात | Civil Engineering in Hindi #Shorts",
+   "publish": "2026-12-10T21:00:00Z",
+   "uploaded": "2026-12-10T06:43:43.412068Z",
    "views": 0,
    "likes": 0,
    "privacy": "private"
