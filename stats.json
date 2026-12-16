@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-15T13:12:20.043164Z",
+ "updated": "2026-12-16T07:54:58.533915Z",
  "by_language": {
   "en": {
    "videos": 8,
-   "avg_views": 6.6
+   "avg_views": 7.0
   },
   "te": {
    "videos": 9,
@@ -11,7 +11,7 @@
   },
   "hi": {
    "videos": 9,
-   "avg_views": 9.2
+   "avg_views": 9.6
   }
  },
  "videos": [
@@ -143,7 +143,7 @@
    "title": "पेंट की मात्रा | Civil Engineering in Hindi #Shorts",
    "publish": "2026-12-10T21:00:00Z",
    "uploaded": "2026-12-10T06:43:26.244503Z",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "privacy": "public"
   },
@@ -176,7 +176,7 @@
    "title": "मेज़रमेंट बुक | Civil Engineering in Hindi #Shorts",
    "publish": "2026-12-10T21:00:00Z",
    "uploaded": "2026-12-10T06:43:33.834626Z",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "privacy": "public"
   },
@@ -187,7 +187,7 @@
    "title": "PCC Below Footings | Civil Engineering Explained #Shorts",
    "publish": "2026-12-10T21:00:00Z",
    "uploaded": "2026-12-10T06:43:36.788866Z",
-   "views": 5,
+   "views": 7,
    "likes": 0,
    "privacy": "public"
   },
@@ -209,7 +209,7 @@
    "title": "नॉमिनल मिक्स अनुपात | Civil Engineering in Hindi #Shorts",
    "publish": "2026-12-10T21:00:00Z",
    "uploaded": "2026-12-10T06:43:43.412068Z",
-   "views": 27,
+   "views": 28,
    "likes": 0,
    "privacy": "public"
   },
@@ -275,7 +275,7 @@
    "title": "PPE on Site | Civil Engineering Explained #Shorts",
    "publish": "2026-12-11T21:00:00Z",
    "uploaded": "2026-12-11T08:33:37.167050Z",
-   "views": 8,
+   "views": 9,
    "likes": 0,
    "privacy": "public"
   },
