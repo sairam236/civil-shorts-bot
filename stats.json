@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-16T23:22:41.729875Z",
+ "updated": "2026-12-17T21:05:09.652404Z",
  "by_language": {
   "en": {
-   "videos": 8,
-   "avg_views": 7.0
+   "videos": 11,
+   "avg_views": 5.4
   },
   "te": {
-   "videos": 9,
-   "avg_views": 6.8
+   "videos": 13,
+   "avg_views": 4.8
   },
   "hi": {
-   "videos": 9,
-   "avg_views": 9.9
+   "videos": 12,
+   "avg_views": 7.5
   }
  },
  "videos": [
@@ -77,7 +77,7 @@
    "title": "नॉमिनल कवर | Civil Engineering in Hindi #Shorts",
    "publish": "2026-12-09T21:00:00Z",
    "uploaded": "2026-12-09T02:24:44.288477Z",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "privacy": "public"
   },
@@ -88,7 +88,7 @@
    "title": "RA Bill Basics | Civil Engineering Explained #Shorts",
    "publish": "2026-12-09T21:00:00Z",
    "uploaded": "2026-12-09T02:24:46.083378Z",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "privacy": "public"
   },
@@ -121,7 +121,7 @@
    "title": "Bulking of Sand | Civil Engineering Explained #Shorts",
    "publish": "2026-12-10T21:00:00Z",
    "uploaded": "2026-12-10T06:43:20.434535Z",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "privacy": "public"
   },
@@ -154,7 +154,7 @@
    "title": "Fe500 vs Fe500D | Civil Engineering Explained #Shorts",
    "publish": "2026-12-10T21:00:00Z",
    "uploaded": "2026-12-10T06:43:28.938319Z",
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "privacy": "public"
   },
@@ -286,7 +286,7 @@
    "title": "స్టీల్ బరువు డి స్క్వేర్ బై 162 | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
    "publish": "2026-12-11T21:00:00Z",
    "uploaded": "2026-12-11T08:33:39.643137Z",
-   "views": 15,
+   "views": 16,
    "likes": 0,
    "privacy": "public"
   },
@@ -298,6 +298,116 @@
    "publish": "2026-12-11T21:00:00Z",
    "uploaded": "2026-12-11T08:33:42.089782Z",
    "views": 7,
+   "likes": 0,
+   "privacy": "public"
+  },
+  {
+   "id": "_xXIm5xsLaw",
+   "lang": "en",
+   "file": "One_Way_Two_Way_Slab",
+   "title": "One-way vs Two-way Slab | Civil Engineering Explained #Shorts",
+   "publish": null,
+   "uploaded": "2026-12-17T20:58:04.855315Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "public"
+  },
+  {
+   "id": "sFv2nj4a3cA",
+   "lang": "te",
+   "file": "Cement_Storage",
+   "title": "సిమెంట్ స్టోరేజ్ | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
+   "publish": null,
+   "uploaded": "2026-12-17T20:58:06.347093Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "public"
+  },
+  {
+   "id": "sdZ1_Nvtq44",
+   "lang": "te",
+   "file": "Column_Shuttering",
+   "title": "కాలమ్ షట్టరింగ్ ఏరియా | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
+   "publish": null,
+   "uploaded": "2026-12-17T21:04:26.866844Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "public"
+  },
+  {
+   "id": "Lm0BXRU4yl4",
+   "lang": "hi",
+   "file": "Honeycombing",
+   "title": "हनीकॉम्बिंग – कारण और रिपेयर | Civil Engineering in Hindi #Shorts",
+   "publish": null,
+   "uploaded": "2026-12-17T21:04:28.307227Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "public"
+  },
+  {
+   "id": "NEo-77UcP-k",
+   "lang": "en",
+   "file": "Rise_and_Fall",
+   "title": "Reduced Level – Rise and Fall | Civil Engineering Explained #Shorts",
+   "publish": null,
+   "uploaded": "2026-12-17T21:04:30.162709Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "public"
+  },
+  {
+   "id": "WWB1s8e0HMw",
+   "lang": "te",
+   "file": "Mobilisation_Advance",
+   "title": "మొబిలైజేషన్ అడ్వాన్స్ | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
+   "publish": null,
+   "uploaded": "2026-12-17T21:04:32.315873Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "public"
+  },
+  {
+   "id": "__NwKYb81Jo",
+   "lang": "hi",
+   "file": "Silt_Content_Test",
+   "title": "रेत में सिल्ट टेस्ट | Civil Engineering in Hindi #Shorts",
+   "publish": null,
+   "uploaded": "2026-12-17T21:04:34.086836Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "public"
+  },
+  {
+   "id": "F9ijqeByILU",
+   "lang": "en",
+   "file": "Slab_Concrete",
+   "title": "Slab Concrete Quantity | Civil Engineering Explained #Shorts",
+   "publish": null,
+   "uploaded": "2026-12-17T21:04:36.283583Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "public"
+  },
+  {
+   "id": "zSVezo-ataY",
+   "lang": "te",
+   "file": "Cover_Blocks",
+   "title": "కవర్ బ్లాక్స్ | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
+   "publish": null,
+   "uploaded": "2026-12-17T21:04:38.214961Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "public"
+  },
+  {
+   "id": "ptfHmiNQ1V8",
+   "lang": "hi",
+   "file": "Extra_vs_Substituted",
+   "title": "एक्स्ट्रा आइटम और सब्स्टिट्यूटेड आइटम | Civil Engineering in Hindi #Shorts",
+   "publish": null,
+   "uploaded": "2026-12-17T21:04:40.391969Z",
+   "views": 0,
    "likes": 0,
    "privacy": "public"
   }
