@@ -29,8 +29,11 @@ def main(n):
         try:
             vid = upload.upload(path, o, pub)
         except Exception as e:
-            print('backlog stopped:', e, flush=True)
-            break
+            if upload.is_quota(e):
+                print('backlog stopped (daily limit):', e, flush=True)
+                break
+            print('skipped one video:', e, flush=True)
+            continue
         log.append(dict(key=o['key'], id=vid, lang=o['lang'], title=o['title'], publish=pub,
                         uploaded=dt.datetime.utcnow().isoformat() + 'Z'))
         json.dump(log, open(logp, 'w'), ensure_ascii=False, indent=1)

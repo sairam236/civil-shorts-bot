@@ -28,14 +28,24 @@ def publish_time():
     return t.strftime('%Y-%m-%dT%H:%M:%SZ')
 
 
+def clean(t):
+    """YouTube refuses < and > in titles, descriptions and tags."""
+    return t.replace('<=', '≤').replace('>=', '≥').replace('<', '‹').replace('>', '›')
+
+
 def upload(path, S, publish):
     status = {'selfDeclaredMadeForKids': False, 'license': 'youtube'}
     if publish:
         status.update(privacyStatus='private', publishAt=publish)
     else:
         status.update(privacyStatus='public')
-    body = {'snippet': {'title': S['title'][:100], 'description': S['description'][:4900],
-                        'tags': S.get('tags', [])[:30], 'categoryId': '27',
+    tags, total = [], 0
+    for t in S.get('tags', []):
+        t = clean(t).strip()
+        if t and total + len(t) + 2 <= 480:
+            tags.append(t); total += len(t) + 2
+    body = {'snippet': {'title': clean(S['title'])[:100], 'description': clean(S['description'])[:4900],
+                        'tags': tags, 'categoryId': '27',
                         'defaultLanguage': AUDIO[S['lang']], 'defaultAudioLanguage': AUDIO[S['lang']]},
             'status': status}
     req = yt().videos().insert(part='snippet,status', body=body,
@@ -76,3 +86,8 @@ def stats():
 
 if __name__ == '__main__':
     stats()
+
+
+def is_quota(e):
+    t = str(e)
+    return 'quota' in t.lower() or 'uploadLimitExceeded' in t or 'rateLimitExceeded' in t
