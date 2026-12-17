@@ -55,7 +55,7 @@ jobs:
         run: |
           D=$(ls queue | sort | head -1)
           echo "day=$D" >> $GITHUB_OUTPUT
-          L=$(grep -ho "'lang': '[a-z]*'" queue/$D/*.py 2>/dev/null | sort -u | grep -o "[a-z][a-z]'$" | tr -d "'" | tr '\n' ' ')
+          L=$(grep -ho "'lang': '[a-z]*'" queue/*/*.py 2>/dev/null | sort -u | grep -o "[a-z][a-z]'$" | tr -d "'" | tr '\n' ' ')
           echo "langs=$L" >> $GITHUB_OUTPUT
           echo "key=$(echo $L | tr ' ' '-')" >> $GITHUB_OUTPUT
           echo "day $D langs $L"
