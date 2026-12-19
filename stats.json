@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-18T21:08:15.709886Z",
+ "updated": "2026-12-19T20:15:12.166730Z",
  "by_language": {
   "en": {
-   "videos": 14,
-   "avg_views": 5.3
+   "videos": 17,
+   "avg_views": 5.4
   },
   "te": {
-   "videos": 17,
-   "avg_views": 4.5
+   "videos": 21,
+   "avg_views": 4.2
   },
   "hi": {
-   "videos": 15,
-   "avg_views": 6.6
+   "videos": 18,
+   "avg_views": 6.1
   }
  },
  "videos": [
@@ -44,7 +44,7 @@
    "title": "एक घन मीटर में ईंटें | Civil Engineering in Hindi #Shorts",
    "publish": "2026-12-09T21:00:00Z",
    "uploaded": "2026-12-09T02:24:39.126957Z",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "privacy": "public"
   },
@@ -143,7 +143,7 @@
    "title": "पेंट की मात्रा | Civil Engineering in Hindi #Shorts",
    "publish": "2026-12-10T21:00:00Z",
    "uploaded": "2026-12-10T06:43:26.244503Z",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "privacy": "public"
   },
@@ -231,7 +231,7 @@
    "title": "OPC, PPC और PSC में फ़र्क | Civil Engineering in Hindi #Shorts",
    "publish": "2026-12-11T21:00:00Z",
    "uploaded": "2026-12-11T08:33:27.942049Z",
-   "views": 17,
+   "views": 19,
    "likes": 0,
    "privacy": "public"
   },
@@ -308,7 +308,7 @@
    "title": "One-way vs Two-way Slab | Civil Engineering Explained #Shorts",
    "publish": null,
    "uploaded": "2026-12-17T20:58:04.855315Z",
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "privacy": "public"
   },
@@ -352,7 +352,7 @@
    "title": "Reduced Level – Rise and Fall | Civil Engineering Explained #Shorts",
    "publish": null,
    "uploaded": "2026-12-17T21:04:30.162709Z",
-   "views": 5,
+   "views": 8,
    "likes": 0,
    "privacy": "public"
   },
@@ -363,7 +363,7 @@
    "title": "మొబిలైజేషన్ అడ్వాన్స్ | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
    "publish": null,
    "uploaded": "2026-12-17T21:04:32.315873Z",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "privacy": "public"
   },
@@ -385,7 +385,7 @@
    "title": "Slab Concrete Quantity | Civil Engineering Explained #Shorts",
    "publish": null,
    "uploaded": "2026-12-17T21:04:36.283583Z",
-   "views": 10,
+   "views": 12,
    "likes": 0,
    "privacy": "public"
   },
@@ -418,7 +418,7 @@
    "title": "Cantilever – Where is Tension? | Civil Engineering Explained #Shorts",
    "publish": null,
    "uploaded": "2026-12-18T20:59:13.478519Z",
-   "views": 0,
+   "views": 3,
    "likes": 0,
    "privacy": "public"
   },
@@ -429,7 +429,7 @@
    "title": "కార్పెట్, బిల్ట్ అప్, ప్లింత్ ఏరియా | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
    "publish": null,
    "uploaded": "2026-12-18T20:59:15.230705Z",
-   "views": 0,
+   "views": 5,
    "likes": 0,
    "privacy": "public"
   },
@@ -440,7 +440,7 @@
    "title": "ట్రాపెజాయిడల్ ఫుటింగ్ కాంక్రీట్ | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
    "publish": null,
    "uploaded": "2026-12-18T21:07:31.998194Z",
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "privacy": "public"
   },
@@ -451,7 +451,7 @@
    "title": "सीमेंट के फ़ील्ड टेस्ट | Civil Engineering in Hindi #Shorts",
    "publish": null,
    "uploaded": "2026-12-18T21:07:33.474860Z",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "privacy": "public"
   },
@@ -462,7 +462,7 @@
    "title": "Liquidated Damages | Civil Engineering Explained #Shorts",
    "publish": null,
    "uploaded": "2026-12-18T21:07:35.223392Z",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "privacy": "public"
   },
@@ -473,7 +473,7 @@
    "title": "ప్లాస్టర్ మందం, కోట్లు | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
    "publish": null,
    "uploaded": "2026-12-18T21:07:37.608307Z",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "privacy": "public"
   },
@@ -484,7 +484,7 @@
    "title": "बीम की शटरिंग एरिया | Civil Engineering in Hindi #Shorts",
    "publish": null,
    "uploaded": "2026-12-18T21:07:39.006472Z",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "privacy": "public"
   },
@@ -495,7 +495,7 @@
    "title": "Working at Height | Civil Engineering Explained #Shorts",
    "publish": null,
    "uploaded": "2026-12-18T21:07:40.693445Z",
-   "views": 0,
+   "views": 6,
    "likes": 0,
    "privacy": "public"
   },
@@ -506,7 +506,7 @@
    "title": "ఆటో లెవెల్ – స్టాఫ్ రీడింగ్ | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
    "publish": null,
    "uploaded": "2026-12-18T21:07:42.637049Z",
-   "views": 0,
+   "views": 3,
    "likes": 0,
    "privacy": "public"
   },
@@ -517,9 +517,119 @@
    "title": "संप की क्षमता | Civil Engineering in Hindi #Shorts",
    "publish": null,
    "uploaded": "2026-12-18T21:07:44.307103Z",
-   "views": 0,
+   "views": 4,
    "likes": 0,
    "privacy": "public"
+  },
+  {
+   "id": "LHQAUE5RlYc",
+   "lang": "en",
+   "file": "Cement_Reconciliation",
+   "title": "Cement Reconciliation | Civil Engineering Explained #Shorts",
+   "publish": "2026-12-19T21:00:00Z",
+   "uploaded": "2026-12-19T20:04:51.824020Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "private"
+  },
+  {
+   "id": "kLAtdm0kDBM",
+   "lang": "te",
+   "file": "Column_Plumb_Check",
+   "title": "కాలమ్ ప్లంబ్ చెక్ | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
+   "publish": "2026-12-19T21:00:00Z",
+   "uploaded": "2026-12-19T20:04:53.920496Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "private"
+  },
+  {
+   "id": "3mMMyIZS5HI",
+   "lang": "te",
+   "file": "Beam_Concrete",
+   "title": "బీమ్ కాంక్రీట్ – జంక్షన్ కటింగ్ | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
+   "publish": "2026-12-19T21:00:00Z",
+   "uploaded": "2026-12-19T20:14:28.049478Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "private"
+  },
+  {
+   "id": "fw6USEyuJ_8",
+   "lang": "hi",
+   "file": "Daily_Progress_Report",
+   "title": "डेली प्रोग्रेस रिपोर्ट | Civil Engineering in Hindi #Shorts",
+   "publish": "2026-12-19T21:00:00Z",
+   "uploaded": "2026-12-19T20:14:30.268204Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "private"
+  },
+  {
+   "id": "YBDGUXaS82w",
+   "lang": "en",
+   "file": "Msand_vs_River_Sand",
+   "title": "M-sand vs River Sand | Civil Engineering Explained #Shorts",
+   "publish": "2026-12-19T21:00:00Z",
+   "uploaded": "2026-12-19T20:14:33.626151Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "private"
+  },
+  {
+   "id": "bqF5rAMplSA",
+   "lang": "te",
+   "file": "Lap_Location",
+   "title": "ల్యాప్ ఎక్కడ ఇవ్వాలి | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
+   "publish": "2026-12-19T21:00:00Z",
+   "uploaded": "2026-12-19T20:14:36.000433Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "private"
+  },
+  {
+   "id": "V7oJCG7Fo0E",
+   "lang": "hi",
+   "file": "Backfilling_Quantity",
+   "title": "बैकफ़िलिंग की मात्रा | Civil Engineering in Hindi #Shorts",
+   "publish": "2026-12-19T21:00:00Z",
+   "uploaded": "2026-12-19T20:14:38.068147Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "private"
+  },
+  {
+   "id": "9LpO8vDnpnc",
+   "lang": "en",
+   "file": "Scaffolding_Checks",
+   "title": "Scaffolding Checks | Civil Engineering Explained #Shorts",
+   "publish": "2026-12-19T21:00:00Z",
+   "uploaded": "2026-12-19T20:14:40.654486Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "private"
+  },
+  {
+   "id": "E3GQTN9rlts",
+   "lang": "te",
+   "file": "Soaking_Bricks",
+   "title": "ఇటుకలు నానబెట్టడం | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
+   "publish": "2026-12-19T21:00:00Z",
+   "uploaded": "2026-12-19T20:14:42.733079Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "private"
+  },
+  {
+   "id": "k8UW5v4ZcDM",
+   "lang": "hi",
+   "file": "Load_Path",
+   "title": "बिल्डिंग में लोड पाथ | Civil Engineering in Hindi #Shorts",
+   "publish": "2026-12-19T21:00:00Z",
+   "uploaded": "2026-12-19T20:14:45.650335Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "private"
   }
  ]
 }
