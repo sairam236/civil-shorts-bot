@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-20T20:32:28.064532Z",
+ "updated": "2026-12-21T23:27:51.866074Z",
  "by_language": {
   "en": {
-   "videos": 20,
-   "avg_views": 5.0
+   "videos": 21,
+   "avg_views": 5.7
   },
   "te": {
-   "videos": 25,
+   "videos": 26,
    "avg_views": 4.1
   },
   "hi": {
    "videos": 21,
-   "avg_views": 5.5
+   "avg_views": 5.8
   }
  },
  "videos": [
@@ -88,7 +88,7 @@
    "title": "RA Bill Basics | Civil Engineering Explained #Shorts",
    "publish": "2026-12-09T21:00:00Z",
    "uploaded": "2026-12-09T02:24:46.083378Z",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "privacy": "public"
   },
@@ -308,7 +308,7 @@
    "title": "One-way vs Two-way Slab | Civil Engineering Explained #Shorts",
    "publish": null,
    "uploaded": "2026-12-17T20:58:04.855315Z",
-   "views": 4,
+   "views": 6,
    "likes": 1,
    "privacy": "public"
   },
@@ -418,7 +418,7 @@
    "title": "Cantilever – Where is Tension? | Civil Engineering Explained #Shorts",
    "publish": null,
    "uploaded": "2026-12-18T20:59:13.478519Z",
-   "views": 3,
+   "views": 6,
    "likes": 0,
    "privacy": "public"
   },
@@ -462,7 +462,7 @@
    "title": "Liquidated Damages | Civil Engineering Explained #Shorts",
    "publish": null,
    "uploaded": "2026-12-18T21:07:35.223392Z",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "privacy": "public"
   },
@@ -528,7 +528,7 @@
    "title": "Cement Reconciliation | Civil Engineering Explained #Shorts",
    "publish": "2026-12-19T21:00:00Z",
    "uploaded": "2026-12-19T20:04:51.824020Z",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "privacy": "public"
   },
@@ -561,7 +561,7 @@
    "title": "डेली प्रोग्रेस रिपोर्ट | Civil Engineering in Hindi #Shorts",
    "publish": "2026-12-19T21:00:00Z",
    "uploaded": "2026-12-19T20:14:30.268204Z",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "privacy": "public"
   },
@@ -605,7 +605,7 @@
    "title": "Scaffolding Checks | Civil Engineering Explained #Shorts",
    "publish": "2026-12-19T21:00:00Z",
    "uploaded": "2026-12-19T20:14:40.654486Z",
-   "views": 3,
+   "views": 6,
    "likes": 0,
    "privacy": "public"
   },
@@ -627,7 +627,7 @@
    "title": "बिल्डिंग में लोड पाथ | Civil Engineering in Hindi #Shorts",
    "publish": "2026-12-19T21:00:00Z",
    "uploaded": "2026-12-19T20:14:45.650335Z",
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "privacy": "public"
   },
@@ -638,9 +638,9 @@
    "title": "Deviation and Variation Orders | Civil Engineering Explained #Shorts",
    "publish": "2026-12-20T21:00:00Z",
    "uploaded": "2026-12-20T20:26:47.244473Z",
-   "views": 0,
+   "views": 5,
    "likes": 0,
-   "privacy": "private"
+   "privacy": "public"
   },
   {
    "id": "kgfXM82CeCk",
@@ -649,9 +649,9 @@
    "title": "స్కర్టింగ్ పొడవు | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
    "publish": "2026-12-20T21:00:00Z",
    "uploaded": "2026-12-20T20:26:49.026668Z",
-   "views": 0,
+   "views": 2,
    "likes": 0,
-   "privacy": "private"
+   "privacy": "public"
   },
   {
    "id": "XBTXP8NMxYY",
@@ -660,9 +660,9 @@
    "title": "బెంచ్‌మార్క్, టీబీఎం | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
    "publish": "2026-12-20T21:00:00Z",
    "uploaded": "2026-12-20T20:31:54.758191Z",
-   "views": 0,
+   "views": 1,
    "likes": 0,
-   "privacy": "private"
+   "privacy": "public"
   },
   {
    "id": "BOYTq1zniuQ",
@@ -671,9 +671,9 @@
    "title": "वॉटरप्रूफ़िंग एरिया अपटर्न के साथ | Civil Engineering in Hindi #Shorts",
    "publish": "2026-12-20T21:00:00Z",
    "uploaded": "2026-12-20T20:31:56.300311Z",
-   "views": 0,
+   "views": 1,
    "likes": 0,
-   "privacy": "private"
+   "privacy": "public"
   },
   {
    "id": "aJYHZBkcSHk",
@@ -682,9 +682,9 @@
    "title": "TMT Bar Marking and MTC Check | Civil Engineering Explained #Shorts",
    "publish": "2026-12-20T21:00:00Z",
    "uploaded": "2026-12-20T20:31:58.184604Z",
-   "views": 0,
+   "views": 2,
    "likes": 0,
-   "privacy": "private"
+   "privacy": "public"
   },
   {
    "id": "PiwGLrkLiQ8",
@@ -693,9 +693,9 @@
    "title": "సెక్యూర్డ్ అడ్వాన్స్ | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
    "publish": "2026-12-20T21:00:00Z",
    "uploaded": "2026-12-20T20:32:00.269014Z",
-   "views": 0,
+   "views": 1,
    "likes": 0,
-   "privacy": "private"
+   "privacy": "public"
   },
   {
    "id": "nF7llyQANAk",
@@ -704,9 +704,9 @@
    "title": "सीढ़ी का कंक्रीट | Civil Engineering in Hindi #Shorts",
    "publish": "2026-12-20T21:00:00Z",
    "uploaded": "2026-12-20T20:32:01.689666Z",
-   "views": 0,
+   "views": 1,
    "likes": 0,
-   "privacy": "private"
+   "privacy": "public"
   },
   {
    "id": "klYyA-YQpco",
@@ -715,9 +715,9 @@
    "title": "Excavation Safety | Civil Engineering Explained #Shorts",
    "publish": "2026-12-20T21:00:00Z",
    "uploaded": "2026-12-20T20:32:03.161663Z",
-   "views": 0,
+   "views": 1,
    "likes": 0,
-   "privacy": "private"
+   "privacy": "public"
   },
   {
    "id": "IqE2hESPp4c",
@@ -726,9 +726,9 @@
    "title": "కంకర సైజ్ ఎలా ఎంచుకోవాలి | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
    "publish": "2026-12-20T21:00:00Z",
    "uploaded": "2026-12-20T20:32:04.627737Z",
-   "views": 0,
+   "views": 1,
    "likes": 0,
-   "privacy": "private"
+   "privacy": "public"
   },
   {
    "id": "27UGlCs2Su4",
@@ -737,9 +737,31 @@
    "title": "कैश फ़्लो S-कर्व | Civil Engineering in Hindi #Shorts",
    "publish": "2026-12-20T21:00:00Z",
    "uploaded": "2026-12-20T20:32:06.311409Z",
+   "views": 2,
+   "likes": 0,
+   "privacy": "public"
+  },
+  {
+   "id": "7gdQc6hf1bw",
+   "lang": "en",
+   "file": "Plinth_Beam_Purpose",
+   "title": "Why a Plinth Beam? | Civil Engineering Explained #Shorts",
+   "publish": null,
+   "uploaded": "2026-12-21T23:27:26.665500Z",
    "views": 0,
    "likes": 0,
-   "privacy": "private"
+   "privacy": "public"
+  },
+  {
+   "id": "o87etzSZphM",
+   "lang": "te",
+   "file": "Long_Wall_Short_Wall",
+   "title": "లాంగ్ వాల్ షార్ట్ వాల్ పద్ధతి | సివిల్ ఇంజనీరింగ్ తెలుగులో #Shorts",
+   "publish": null,
+   "uploaded": "2026-12-21T23:27:28.510646Z",
+   "views": 0,
+   "likes": 0,
+   "privacy": "public"
   }
  ]
 }
